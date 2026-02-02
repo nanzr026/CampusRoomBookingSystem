@@ -1,0 +1,109 @@
+/* CONTACT PAGE */
+
+.contact-page {
+  min-height: 100vh;
+  padding: 120px 80px;
+  background: linear-gradient(135deg, #1a001f, #2d0033);
+  color: white;
+}
+
+/* Title */
+.contact-page h1 {
+  text-align: center;
+  font-size: 44px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.contact-subtitle {
+  text-align: center;
+  color: #cfc3ff;
+  font-size: 15px;
+  margin-bottom: 60px;
+}
+
+/* Main layout */
+.contact-container {
+  max-width: 1100px;
+  margin: auto;
+  display: flex;
+  gap: 60px;
+  background: rgba(255, 255, 255, 0.03);
+  padding: 50px;
+  border-radius: 16px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+}
+
+/* Contact info */
+.contact-info {
+  flex: 1;
+}
+
+.contact-info h3 {
+  color: #a855f7;
+  margin-bottom: 20px;
+  font-size: 22px;
+}
+
+.contact-info p {
+  font-size: 15px;
+  margin-bottom: 14px;
+  color: #ddd;
+}
+
+/* Contact form */
+.contact-form {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 14px 16px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+  background: rgba(255, 255, 255, 0.08);
+  color: white;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+  color: #bbb;
+}
+
+.contact-form textarea {
+  resize: none;
+}
+
+/* Button */
+.contact-form .btn-primary {
+  background: linear-gradient(135deg, #9333ea, #7c3aed);
+  border: none;
+  color: white;
+  padding: 14px;
+  font-size: 15px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.contact-form .btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px rgba(168, 85, 247, 0.4);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .contact-page {
+    padding: 100px 30px;
+  }
+
+  .contact-container {
+    flex-direction: column;
+    padding: 30px;
+  }
+}

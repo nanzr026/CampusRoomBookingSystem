@@ -1,0 +1,262 @@
+/* =========================
+   OVERALL PAGE
+========================= */
+.booking-page {
+  min-height: 100vh;
+  display: flex;
+  background: linear-gradient(135deg, #2e003e, #4c1d95);
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* =========================
+   LEFT INFO PANEL
+========================= */
+.booking-info {
+  flex: 1;
+  padding: 80px 70px;
+  color: white;
+}
+/* Left panel text styling */
+.booking-info h1 {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif; /* sans-serif font */
+  font-size: 2.5rem; /* adjust heading size */
+  font-weight: bold;
+  color: #ffffff; /* keep it white or any color you like */
+  margin-bottom: 15px;
+}
+
+.booking-info p {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 1.1rem; /* slightly bigger paragraph */
+  line-height: 1.6;
+  color: #d9d9d9; /* lighter text color for readability */
+  margin-bottom: 20px;
+}
+
+.booking-info ul {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 1.2rem; /* bigger text for readability */
+  color: #d9d9d9;
+  margin-left: 20px;
+  list-style-type: disc;
+  line-height: 1.8; /* more spacing between lines */
+}
+
+
+.booking-info li {
+  margin-bottom: 14px;
+  padding-left: 26px;
+  position: relative;
+  font-size: 14px;
+}
+
+.booking-info li::before {
+  content: "✔";
+  position: absolute;
+  left: 0;
+  color: #e9d5ff;
+  font-weight: bold;
+}
+
+/* =========================
+   RIGHT FORM CARD
+========================= */
+.booking-card {
+  flex: 1;
+  background: #ffffff;
+  padding: 60px 70px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  box-shadow: -10px 0 40px rgba(0, 0, 0, 0.15);
+}
+.booking-logo {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: bold;
+  color: #d9b3ff; /* light purple */
+  margin-bottom: 15px;
+  letter-spacing: 2px;
+}
+/* Left panel logo text */
+.logo-text {
+   font-size: 4rem;      /* larger for logo feel */
+  font-weight: bold;
+  color: #d9b3ff;          /* light purple */    margin-bottom: 15px;      /* spacing below logo */
+  letter-spacing: 3px;      /* stylized spacing */
+}
+
+
+/* =========================
+   HEADINGS
+========================= */
+.booking-title {
+  color: #4c1d95;
+  font-size: 26px;
+  margin-bottom: 8px;
+}
+
+.section-title {
+  color: #5b21b6;
+  margin-top: 28px;
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+/* =========================
+   HELPER NOTE
+========================= */
+.note {
+  background: #ede9fe;
+  color: #4c1d95;
+  padding: 12px 14px;
+  border-left: 5px solid #7c3aed;
+  border-radius: 6px;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+/* =========================
+   FORM LAYOUT
+========================= */
+.form-row {
+  display: flex;
+  gap: 14px;
+  margin-bottom: 14px;
+}
+
+.form-row input,
+.form-row select {
+  flex: 1;
+  padding: 11px 12px;
+  border-radius: 8px;
+  border: 1px solid #c4b5fd;
+  font-size: 14px;
+  outline: none;
+}
+
+.form-row input:focus,
+.form-row select:focus {
+  border-color: #7c3aed;
+  box-shadow: 0 0 0 2px rgba(124, 58, 237, 0.25);
+}
+
+/* =========================
+   CHECKBOX FEATURES
+========================= */
+.checkbox-group {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  margin: 16px 0 22px;
+  font-size: 14px;
+  color: #374151;
+}
+
+/* =========================
+   BOOK BUTTON
+========================= */
+.book-btn {
+  background: linear-gradient(135deg, #6d28d9, #4c1d95);
+  color: white;
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.book-btn:hover {
+  box-shadow: 0 12px 30px rgba(76, 29, 149, 0.45);
+}
+
+/* =========================
+   BOOKINGS TABLE (FIXED)
+========================= */
+.bookings-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* HEADER */
+.bookings-table th {
+  background: linear-gradient(135deg, #4c1d95, #3b0764);
+  color: white;
+  padding: 12px;
+  font-size: 14px;
+}
+
+/* CELLS — FORCE TEXT COLOR */
+.bookings-table td {
+  padding: 12px;
+  text-align: center;
+  font-size: 14px;
+  color: #111827; /* 🔥 FIX */
+  border-bottom: 1px solid #e5e7eb;
+  background: white;
+}
+
+/* ROOM COLUMN — EXTRA SAFETY */
+.bookings-table td:first-child {
+  font-weight: 600;
+  color: #1f2937; /* 🔥 FIX */
+}
+
+/* STRIPED ROWS */
+.bookings-table tr:nth-child(even) td {
+  background: #faf5ff;
+}
+
+/* HOVER — DO NOT KILL TEXT */
+.bookings-table tr:hover td {
+  background: #f3e8ff;
+  color: #111827; /* 🔥 FIX */
+}
+
+/* =========================
+   CANCEL BUTTON
+========================= */
+.cancel-btn {
+  background: #111827;
+  color: white;
+  border: none;
+  padding: 7px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.cancel-btn:hover {
+  background: #b91c1c;
+}
+
+/* =========================
+   SCROLLABLE BOOKINGS
+========================= */
+.scroll-box {
+  max-height: 260px;
+  overflow-y: auto;
+  margin-top: 10px;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 900px) {
+  .booking-page {
+    flex-direction: column;
+  }
+
+  .booking-info {
+    padding: 50px 30px;
+    text-align: center;
+  }
+
+  .booking-card {
+    padding: 40px 30px;
+  }
+}
